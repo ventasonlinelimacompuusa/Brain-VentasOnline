@@ -29,13 +29,40 @@ Se prepararon 233 fichas adicionales, únicas y fuera del piloto. El libro de co
 
 De las fichas redactadas, 193 se basaron en el stock, 23 se redactaron tras una búsqueda del ERP sin ficha y una tras encontrar una ficha sin texto. En el control se aplicaron S/ 5 a 13 SKU, S/ 10 a 195 y S/ 50 a 25. Se validaron los precios contra el stock original y se confirmó el cierre de las pestañas del ERP al terminar la ampliación.
 
-## Ampliación corregida · 46 fichas vigentes
+## Corrección de surtido · 46 fichas
 
 Tras la aclaración del surtido, se retiraron 187 SKU de las 233 fichas de la primera ampliación. Se excluyeron 186 cases, estuches, fundas, micas, protectores, vidrios o láminas de hidrogel, además del router `RTZTMF937`, ZTE OLO MF937 blanco con chip Claro. El control corregido conserva las 246 filas, con 46 en plantilla, 187 excluidas por surtido y los otros 13 casos de la revisión inicial.
 
 De las 46 fichas corregidas, 16 usan descripción del ERP y 30 usan texto redactado. Hay 17 enlaces de imagen disponibles, 29 fichas pendientes de foto y una presentación de dos piezas. El control registra 22 recargos de S/ 10 y 24 de S/ 50. Se verificó que los SKU retirados correspondieran al surtido descartado y que el Excel de alta conservara solo los SKU permitidos.
 
-Quedaron 52 fichas preparadas entre los 6 SKU del piloto y los 46 de la ampliación corregida. Sigue pendiente el cotejo con el catálogo vigente, completar las fotos indicadas, confirmar la carga y la asociación en MiTienda y luego regularizar disponibilidad y unidades por sucursal.
+## Auditoría de descripciones y recuperación de cinco SKU
+
+En la corrección de surtido, 29 de los 30 textos redactados salieron del stock sin comprobar si el ERP ya tenía descripción. La revisión fue por SKU exacto y cubrió las 46 fichas de esa versión y las cinco incorporaciones. El control resultante registra 51 fichas, con 46 descripciones copiadas del ERP y cinco redactadas después de verificar su ausencia.
+
+| Resultado en ERP | SKU que requirieron redacción |
+|---|---|
+| Ficha encontrada con campo de descripción vacío | `CBLC088TN`, `CBS061ERJO`, `ACDA2598B0` |
+| Sin ficha para el código exacto | `ADBSTPCV8`, `ADAPINT2UM` |
+
+Quedaron cuatro fotos pendientes en el control. Corresponden a `ADBSTPCV8`, `ADAPINT2UM`, `CBS061ERJO` y `ACDA2598B0`. El control del lote auditado registró 23 recargos de S/ 10 y 28 de S/ 50, usando promoción positiva cuando existía y precio regular en los demás casos.
+
+El filtro inicial dejó en revisión cinco productos con stock por falta de categoría asignada. Se incorporaron al control de alta para las seis tiendas con los siguientes valores del desplegable.
+
+| SKU | Producto | Categoría |
+|---|---|---|
+| `AAZALXES52` | Amazon Echo Show 5, 2.ª generación, negro | Otros Accesorios de Tecnología |
+| `ASAMBLXA5G` | Amazon Echo Dot, 5.ª generación, blanco | Parlantes o bocinas |
+| `ASISALX5TO` | Amazon Echo Dot, 5.ª generación, gris | Parlantes o bocinas |
+| `ASISALXEC5` | Amazon Echo Dot, 5.ª generación, azul | Parlantes o bocinas |
+| `UGR50654` | Presentador inalámbrico Ugreen 50654 | Otros Accesorios de Tecnología |
+
+Se conciliaron 22 SKU únicos de la lista consultada. Cinco se agregaron al control, cuatro figuraban en la ampliación (`AHUBCM693`, `CENW106CE`, `CABUGREHDM` y `CBLIMUS35`) y dos ya estaban en el piloto (`CA11262NW` y `APUG221ST`). Nueve constaban en exportaciones anteriores de MiTienda, con las tiendas registradas en `SKU consultados`. Se dejaron fuera los dos códigos de una unidad de la lista, `CABPO8GE00` y `CABDEIMPGE`.
+
+Al retomar el trabajo se detectó una diferencia. El control incluye 51 fichas y la copia de `Productos_Personalizados_Validado_ERP.xlsx` usada en el cruce de candidatos tenía 50. Faltaba `ASISALX5TO`, que figura en el control con descripción e imagen. Una comprobación posterior de la copia disponible contó 49 y también encontró ausente `ACDA2598B0`. Las causas de las diferencias quedan sin confirmar. Antes de usar el Excel de alta, cotejar los SKU efectivos con el control y con las exclusiones confirmadas. El piloto contiene seis fichas distintas de la ampliación auditada.
+
+## Revisión de productos adicionales
+
+Se volvió a cruzar el inventario completo con los archivos de alta y las exportaciones disponibles de MiTienda. El Excel resultante identifica 339 candidatos adicionales con saldo consolidado de dos unidades o más, incluidas seis fichas contrastadas en el ERP. Hay 22 memorias RAM pendientes de categoría. La revisión también confirmó la diferencia del Echo Dot gris y la registró en el reporte. El [procedimiento y resultado de la revisión](revisar-candidatos.md) explica el criterio, el resumen de los 4.127 SKU y los pendientes para un siguiente lote.
 
 ## Archivos de trabajo y entregables
 
@@ -52,7 +79,10 @@ Los siguientes nombres son referencias del espacio de trabajo `Actualzar Stock`.
 | `Control_Rappi_Lima_y_Provincia.xlsx` | Selección de candidatos, cantidades del piloto por tienda, precios y enlaces a fotos del piloto. |
 | `Productos_Personalizados_Ampliacion.xlsx` | Plantilla histórica de 233 fichas, previa a la corrección de surtido. |
 | `Control_Alta_Rappi_Seis_Tiendas.xlsx` | Control histórico de la primera ampliación. |
-| `Productos_Personalizados_Ampliacion_Corregida.xlsx` | Plantilla vigente para las 46 fichas de la ampliación corregida. |
-| `Control_Alta_Rappi_Seis_Tiendas_Corregido.xlsx` | Control vigente de los 246 candidatos con precios, fotos, exclusiones e incidencias. |
+| `Productos_Personalizados_Ampliacion_Corregida.xlsx` | Plantilla histórica de 46 fichas posterior a la corrección de surtido. |
+| `Control_Alta_Rappi_Seis_Tiendas_Corregido.xlsx` | Control de los 246 candidatos posterior a la corrección de surtido. |
+| `Productos_Personalizados_Validado_ERP.xlsx` | Plantilla de la auditoría ERP. La copia de referencia tenía 50 SKU durante el cruce y 49 en una comprobación posterior. |
+| `Control_Alta_Rappi_Validado_ERP.xlsx` | Control de 251 registros, incluidas 51 fichas previstas, sus descripciones y fotos. La pestaña `SKU consultados` conserva las 22 comprobaciones solicitadas. |
+| `Revision_Productos_Adicionales_Rappi.xlsx` | Resumen del nuevo cruce y detalle de 616 SKU con candidatura o revisión pendiente. |
 
-Los seis Excel de salida quedaron en `outputs/01a1ffa3-4b7a-7e23-bbd2-e60966d51503/`. Los datos intermedios de clasificación y de control estaban en `.stock-work/rappi/`. La revisión más reciente queda en los archivos con nombre `Corregida` o `Corregido`. El cotejo de catálogo previo a una nueva carga requiere exportaciones vigentes.
+Los Excel de salida quedaron en `outputs/01a1ffa3-4b7a-7e23-bbd2-e60966d51503/`. La evidencia intermedia de la auditoría está en `.stock-work/rappi/audit-erp-captures.json`, `.stock-work/rappi/audit-expansion.json` y `.stock-work/rappi/audit-reconciliation.json`. El cotejo de catálogo previo a una nueva carga requiere exportaciones vigentes. La carga, la asociación por sucursal y la regularización de disponibilidad siguen pendientes de confirmar.
