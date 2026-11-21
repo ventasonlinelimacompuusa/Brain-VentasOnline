@@ -20,6 +20,6 @@ El flujo confirmado prepara una ficha por SKU para asociarla a Plaza Norte, Plaz
 
 ## Punto de partida para retomar el trabajo
 
-Para retomar el alta, usar `Productos_Personalizados_Rappi_Stock_Por_Tienda.xlsx` y `Control_Alta_Rappi_Stock_Por_Tienda.xlsx`. La plantilla vigente contiene 67 fichas, con seis fotos pendientes. El control reúne 416 SKU, incluidos 337 excluidos por stock, 10 memorias RAM pendientes de categoría y dos fichas con descripción contradictoria. Quedan por confirmar el catálogo vigente, la carga y la asociación en el portal.
+Para retomar el alta, usar `Productos_Personalizados_Rappi_Saldo_Fisico.xlsx` y `Control_Alta_Rappi_Saldo_Fisico.xlsx`. La plantilla vigente contiene 42 fichas, con tres fotos pendientes. De ellas, 41 tienen por lo menos tres unidades físicas en una misma tienda Rappi. El Aula F75 Max es la única excepción de alta y requiere confirmar su saldo por sucursal para activar disponibilidad. El control reúne 416 SKU y registra nueve memorias RAM con stock suficiente y categoría pendiente. Quedan por confirmar el catálogo vigente, la carga y la asociación en el portal.
 
 El [historial](historial.md) conserva las etapas anteriores. Para actualizar la selección con un nuevo corte, consultar el [criterio de stock total y físico por tienda](validar-stock-para-alta.md) y verificar los datos que cambiaron.
