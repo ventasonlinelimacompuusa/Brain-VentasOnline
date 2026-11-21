@@ -68,6 +68,18 @@ Se volvió a cruzar el inventario completo con los archivos de alta y las export
 
 El [lote consolidado](consolidar-lote.md) quedó con 89 fichas para las seis tiendas. Se conservaron 49 filas de la ampliación guardada y seis del piloto, y se incorporaron 34 fichas nuevas. La selección guardada dejó fuera `ACDA2598B0` y `ASISALX5TO`. El control contiene 416 registros, incluidos los 327 SKU pendientes y los 89 de la plantilla. Se verificaron los códigos, las descripciones y la coherencia de los precios. Hay cinco fotos por completar. Los nueve Excel de etapas previas se retiraron de la carpeta de entrega tras validar los dos archivos consolidados.
 
+## Revisión intermedia · mínimo de 20 unidades totales
+
+Se aplicó el mínimo de 20 unidades de `TOTAL` por SKU a las 89 fichas de la plantilla consolidada y a las filas pendientes del control. Se conservaron 28 fichas y se retiraron 61 por saldo inferior al umbral. De los 298 pendientes de ERP, 296 quedaron fuera por stock. Los otros dos fueron `CACA6CACOD` y `CABLUTPCT5`, cables Dixon con 157 y 75 unidades, respectivamente, todo el saldo en Tacna. Se buscó cada código exacto en el ERP y se redactaron sus descripciones después de confirmar que la búsqueda no devolvía ficha. La plantilla quedó con 30 SKU para las seis tiendas.
+
+En el control de 416 registros quedaron 381 SKU excluidos por stock y cinco RAM que cumplían el mínimo con categoría pendiente. Las tres fotos pendientes correspondían a `PDMOCDENC` y los dos Dixon. `ASISALX5TO` tenía 247 unidades y quedó fuera al respetar la selección de la plantilla guardada. Se entregó `Control_Alta_Rappi_Minimo_20.xlsx` con nombre propio porque el control anterior estaba abierto en Excel. La evidencia de esta etapa está en `.stock-work/rappi/minimum-stock.json`.
+
+## Revisión vigente · 13 unidades totales o 3 en tienda
+
+Se recalcularon los 416 registros con el [criterio de stock total y físico por tienda](validar-stock-para-alta.md). Se mantuvieron las 30 fichas intermedias y se agregaron 37, incluidas ocho por saldo físico en una tienda y el Aula `TAUF75BDS` por inclusión solicitada. El resultado fue de 67 fichas. El combo Havit `TCMUHGT12` se verificó en el ERP y entró por sus 15 unidades consolidadas en Tacna. La selección conservó las omisiones de `ACDA2598B0` y `ASISALX5TO`.
+
+El control vigente registra 337 excluidos por stock, 10 RAM con categoría pendiente y dos fichas con descripciones contradictorias. Quedaron seis fotos por completar. La plantilla de 30 fichas seguía abierta, por lo que la entrega de 67 se guardó con el nombre `Productos_Personalizados_Rappi_Stock_Por_Tienda.xlsx`. Para cargar, usar los dos archivos identificados como vigentes en la tabla.
+
 ## Archivos de trabajo y entregables
 
 Los siguientes nombres son referencias del espacio de trabajo `Actualzar Stock`.
@@ -88,7 +100,10 @@ Los siguientes nombres son referencias del espacio de trabajo `Actualzar Stock`.
 | `Productos_Personalizados_Validado_ERP.xlsx` | Plantilla de la auditoría ERP. La copia de referencia tenía 50 SKU durante el cruce y 49 en una comprobación posterior. |
 | `Control_Alta_Rappi_Validado_ERP.xlsx` | Control de 251 registros, incluidas 51 fichas previstas, sus descripciones y fotos. La pestaña `SKU consultados` conserva las 22 comprobaciones solicitadas. |
 | `Revision_Productos_Adicionales_Rappi.xlsx` | Resumen del nuevo cruce y detalle de 616 SKU con candidatura o revisión pendiente. |
-| `Productos_Personalizados_Rappi.xlsx` | **Vigente.** Plantilla de alta con 89 fichas. |
-| `Control_Alta_Rappi.xlsx` | **Vigente.** Control con 416 registros y el estado de los 339 candidatos adicionales. |
+| `Productos_Personalizados_Rappi.xlsx` | Nombre utilizado en el consolidado de 89 fichas y, luego, en la revisión de 30 fichas. La copia que quedó abierta en la carpeta de entrega corresponde a 30 fichas. |
+| `Control_Alta_Rappi.xlsx` | Control histórico del consolidado de 89 fichas. |
+| `Control_Alta_Rappi_Minimo_20.xlsx` | Control histórico de la revisión de mínimo 20. |
+| `Productos_Personalizados_Rappi_Stock_Por_Tienda.xlsx` | **Vigente.** Plantilla de alta con 67 fichas. |
+| `Control_Alta_Rappi_Stock_Por_Tienda.xlsx` | **Vigente.** Control de 416 SKU con stock físico por tienda y criterio aplicado. |
 
-Los dos entregables vigentes están en `outputs/01a1ffa3-4b7a-7e23-bbd2-e60966d51503/`. Las versiones reemplazadas se pueden recuperar de `.stock-work/rappi/versiones-reemplazadas/`. La evidencia intermedia de la auditoría está en `.stock-work/rappi/audit-erp-captures.json`, `.stock-work/rappi/audit-expansion.json` y `.stock-work/rappi/audit-reconciliation.json`. La carga, la asociación por sucursal y la regularización de disponibilidad siguen pendientes de confirmar.
+Los dos entregables vigentes están en `outputs/01a1ffa3-4b7a-7e23-bbd2-e60966d51503/`. El archivo histórico `.stock-work/rappi/versiones-reemplazadas/` contiene las subcarpetas `antes-minimo-20-d923328718d5/` para el lote de 89 fichas y `antes-stock-por-tienda-f22af2d1e702/` para el de 30. La evidencia intermedia de la auditoría está en `.stock-work/rappi/audit-erp-captures.json`, `.stock-work/rappi/audit-expansion.json` y `.stock-work/rappi/audit-reconciliation.json`. La carga, la asociación por sucursal y la regularización de disponibilidad siguen pendientes de confirmar.
