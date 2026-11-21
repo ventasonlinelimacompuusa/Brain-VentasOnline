@@ -1,0 +1,34 @@
+# Actualizar stock de productos existentes
+
+- [Lima](lima.md) — Plaza Norte, Plaza Lima Sur y Mall del Sur.
+- [Provincia](provincia.md) — Arequipa, Cerro Colorado y Cusco.
+- [Historial, archivos e incidencias](historial.md) — resultados de las ejecuciones de noviembre de 2026.
+
+## Preparar el cruce
+
+1. Reunir una exportación vigente de MiTienda y el inventario de la región. Guardar una copia de trabajo de la exportación. Registrar la fecha del corte y confirmar que ambas fuentes corresponden a las sucursales que se van a actualizar.
+2. Revisar la segunda hoja `Productos`. En los formatos validados, los datos empiezan en la fila 6. `C` es el ID de tienda, `D` el nombre de tienda, `E` el ID de producto, `G` el SKU, `H` el nombre de producto, `M` la disponibilidad y `N` las unidades disponibles. Considerar también las filas ocultas o filtradas.
+3. Indexar el inventario por `CODIGO` y detectar duplicados antes de cruzar. Un duplicado ambiguo impide decidir qué saldo corresponde. En las ejecuciones originales el cálculo se detenía si el inventario contenía códigos duplicados.
+4. Para comparar, quitar el prefijo inicial `compuusape_`, incluidas sus repeticiones consecutivas. La detección del prefijo admite variaciones de mayúsculas. Comparar el código restante de forma exacta y como texto, respetando las letras, separadores y ceros iniciales. Conservar el SKU original de MiTienda en el Excel.
+5. Si el código resultante contiene exclusivamente dígitos, asignar `NO` y `0`. Para los demás códigos, exigir una coincidencia exacta y una tienda identificada. Registrar como pendiente un SKU vacío o ilegible, un código ausente, una tienda no confirmada o un saldo inválido.
+
+## Calcular disponibilidad y unidades
+
+Usar la fórmula de la tienda descrita en [Lima](lima.md) o [Provincia](provincia.md). Cada componente requerido debe ser un entero mayor o igual a cero. Un saldo vacío, con texto, decimal o negativo requiere revisión.
+
+| Saldo válido de la tienda o total aplicable | Disponibilidad (`M`) | Unidades disponibles (`N`) |
+|---:|---|---:|
+| 0 a 2 | `NO` | 0 |
+| 3 a 4 | `SI` | 1 |
+| 5 o más | `SI` | 2 |
+
+En Arequipa se exige además que `TIENDA MA.` tenga al menos 1 unidad. Cuando tiene cero y los saldos son válidos, queda `NO` y `0` aunque el almacén `PRINCIPAL` tenga existencias.
+
+## Guardar y validar
+
+1. Escribir únicamente en `M` y `N` de las filas verificadas de la copia. En los casos pendientes conservar ambas celdas con sus valores originales. Guardar el resultado como un Excel nuevo.
+2. Volver a abrir el resultado y recalcular cada fila desde el inventario original. Comprobar las transiciones en 2, 3, 4 y 5 unidades, los casos de saldo compartido, los códigos numéricos y el tratamiento de las incidencias.
+3. Comparar contra la exportación original. Verificar hojas, filas, SKU, tiendas, precios, filtros, validaciones y formato. En la ejecución documentada se comprobó que los cambios del archivo final estuvieran limitados a las celdas de disponibilidad y unidades previstas.
+4. Entregar el Excel y un resumen por tienda de `SI/1`, `SI/2`, `NO/0` y pendientes. Distinguir filas procesadas, verificadas y efectivamente cambiadas. Separar en el resumen las desactivaciones por stock de las desactivaciones por SKU numérico.
+5. En el reporte de incidencias registrar fila de `Productos`, tienda, ID de producto, SKU original, código comparado, nombre, motivo, disponibilidad y unidades conservadas. Identificar cuáles continúan habilitadas con saldo pendiente.
+6. Si se realiza la importación en MiTienda, registrar la fecha y el resultado del portal. Cotejar el cambio por SKU y tienda con una exportación posterior y guardar el detalle de las filas rechazadas.
