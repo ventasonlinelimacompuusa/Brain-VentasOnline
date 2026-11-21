@@ -8,6 +8,7 @@ El flujo confirmado prepara una ficha por SKU para asociarla a Plaza Norte, Plaz
 | 2. Preparar catálogo | [Completar fichas, descripciones e imágenes](completar-fichas.md) | Copia de `ProductosPersonalizados-es.xlsx` con una fila por SKU. |
 | 3. Preparar precios | [Calcular el precio de venta](calcular-precios.md) | Control por código con precio regular, promoción, base, recargo y precio final. |
 | 4. Verificar y cargar | [Validación y continuidad](#validación-y-continuidad) | Registro por SKU y sucursal de la importación, la asociación y cualquier rechazo. |
+| 5. Consolidar versiones | [Plantilla y control consolidados](consolidar-lote.md) | Una plantilla vigente con los SKU verificados y un control para retomar pendientes. |
 
 ## Validación y continuidad
 
@@ -19,6 +20,6 @@ El flujo confirmado prepara una ficha por SKU para asociarla a Plaza Norte, Plaz
 
 ## Punto de partida para retomar el trabajo
 
-Para retomar la ampliación, verificar el Excel de alta vigente contra `Control_Alta_Rappi_Validado_ERP.xlsx`. Ese control prevé 51 fichas y registra cuatro fotos pendientes. Las copias de la plantilla presentaron diferencias de SKU, descritas en el [historial de la preparación](historial.md) junto con las versiones y los seis SKU del piloto. Quedan por confirmar el catálogo vigente, la carga y la asociación en el portal.
+Para retomar el alta, usar `Productos_Personalizados_Rappi.xlsx` y `Control_Alta_Rappi.xlsx`. La plantilla consolidada contiene 89 fichas, con cinco fotos pendientes. El control conserva 327 SKU pendientes. Quedan por confirmar el catálogo vigente, la carga y la asociación en el portal. El [historial de la preparación](historial.md) identifica las versiones reemplazadas y cómo se llegó al lote vigente.
 
-Para evaluar un lote posterior, consultar la [revisión de candidatos adicionales](revisar-candidatos.md). El reporte contiene 339 candidatos y otros casos pendientes, incluidas 22 RAM por categorizar. Cada eventual alta pasa por el cotejo de catálogo y la validación de descripción e imagen.
+Para evaluar un lote posterior, filtrar los estados pendientes del control consolidado y consultar la [revisión de candidatos adicionales](revisar-candidatos.md). De los 339 candidatos, 34 pasaron a la plantilla. Otros 305 siguen pendientes, además de 22 RAM por categorizar.

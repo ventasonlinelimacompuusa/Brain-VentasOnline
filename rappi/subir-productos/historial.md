@@ -64,6 +64,10 @@ Al retomar el trabajo se detectó una diferencia. El control incluye 51 fichas y
 
 Se volvió a cruzar el inventario completo con los archivos de alta y las exportaciones disponibles de MiTienda. El Excel resultante identifica 339 candidatos adicionales con saldo consolidado de dos unidades o más, incluidas seis fichas contrastadas en el ERP. Hay 22 memorias RAM pendientes de categoría. La revisión también confirmó la diferencia del Echo Dot gris y la registró en el reporte. El [procedimiento y resultado de la revisión](revisar-candidatos.md) explica el criterio, el resumen de los 4.127 SKU y los pendientes para un siguiente lote.
 
+## Consolidación de la entrega
+
+El [lote consolidado](consolidar-lote.md) quedó con 89 fichas para las seis tiendas. Se conservaron 49 filas de la ampliación guardada y seis del piloto, y se incorporaron 34 fichas nuevas. La selección guardada dejó fuera `ACDA2598B0` y `ASISALX5TO`. El control contiene 416 registros, incluidos los 327 SKU pendientes y los 89 de la plantilla. Se verificaron los códigos, las descripciones y la coherencia de los precios. Hay cinco fotos por completar. Los nueve Excel de etapas previas se retiraron de la carpeta de entrega tras validar los dos archivos consolidados.
+
 ## Archivos de trabajo y entregables
 
 Los siguientes nombres son referencias del espacio de trabajo `Actualzar Stock`.
@@ -84,5 +88,7 @@ Los siguientes nombres son referencias del espacio de trabajo `Actualzar Stock`.
 | `Productos_Personalizados_Validado_ERP.xlsx` | Plantilla de la auditoría ERP. La copia de referencia tenía 50 SKU durante el cruce y 49 en una comprobación posterior. |
 | `Control_Alta_Rappi_Validado_ERP.xlsx` | Control de 251 registros, incluidas 51 fichas previstas, sus descripciones y fotos. La pestaña `SKU consultados` conserva las 22 comprobaciones solicitadas. |
 | `Revision_Productos_Adicionales_Rappi.xlsx` | Resumen del nuevo cruce y detalle de 616 SKU con candidatura o revisión pendiente. |
+| `Productos_Personalizados_Rappi.xlsx` | **Vigente.** Plantilla de alta con 89 fichas. |
+| `Control_Alta_Rappi.xlsx` | **Vigente.** Control con 416 registros y el estado de los 339 candidatos adicionales. |
 
-Los Excel de salida quedaron en `outputs/01a1ffa3-4b7a-7e23-bbd2-e60966d51503/`. La evidencia intermedia de la auditoría está en `.stock-work/rappi/audit-erp-captures.json`, `.stock-work/rappi/audit-expansion.json` y `.stock-work/rappi/audit-reconciliation.json`. El cotejo de catálogo previo a una nueva carga requiere exportaciones vigentes. La carga, la asociación por sucursal y la regularización de disponibilidad siguen pendientes de confirmar.
+Los dos entregables vigentes están en `outputs/01a1ffa3-4b7a-7e23-bbd2-e60966d51503/`. Las versiones reemplazadas se pueden recuperar de `.stock-work/rappi/versiones-reemplazadas/`. La evidencia intermedia de la auditoría está en `.stock-work/rappi/audit-erp-captures.json`, `.stock-work/rappi/audit-expansion.json` y `.stock-work/rappi/audit-reconciliation.json`. La carga, la asociación por sucursal y la regularización de disponibilidad siguen pendientes de confirmar.
