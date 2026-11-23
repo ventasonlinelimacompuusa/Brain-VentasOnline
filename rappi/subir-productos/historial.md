@@ -123,6 +123,20 @@ Nueve memorias RAM quedaron pendientes de categoría. Las dos fichas con descrip
 
 Los archivos se guardaron en la carpeta local `outputs/rappi-stock-2026-11-23/` del espacio de trabajo `Actualzar Stock`.
 
+### Resultado de la carga en Rappi
+
+El reporte `Productos_Personalizados_Rappi_23-11-2026.xlsx-SUMMARY-20261123132534.csv` quedó en la raíz del espacio de trabajo. Sus 48 SKU coinciden con los 48 de la plantilla. El EAN se reportó vacío en todos.
+
+| Resultado del portal | SKU | Seguimiento |
+|---|---:|---|
+| Producto creado | 22 | Los 22 traen `retailer_product_id`. Revisar la categoría asignada y su asociación. |
+| Producto ya registrado | 24 | Reutilizar la ficha existente y confirmar sus asociaciones. El CSV dejó el ID vacío en estas filas. |
+| Sin imágenes asociadas | 2 | Completar la foto del adaptador Baseus `ADBSTPCV8` y del Echo Dot gris `ASISALX5TO` y reintentar esos dos SKU. |
+
+La lista de fotos pendientes antes del envío tenía seis SKU. El portal reportó falta de imágenes para dos, incluido el Echo Dot gris, que tenía un enlace de ERP en el control. Usar el resultado del portal para el reintento y comprobar que la foto de la variante quede asociada.
+
+Entre las fichas creadas, el hub Astrom `HBATM2881` recibió `Tecnología > Drones > Accesorios Drones` y el cable HDMI Ugreen `CABUGREHDM` recibió `Tecnología > Televisión y video > Televisores`. Queda por confirmar la corrección de ambas categorías. Los 46 SKU creados o ya registrados aparecen en el Excel de asociación. Ver la [lectura del CSV](revisar-reporte-de-alta.md) y el [resultado de la preparación por sucursal](../asociar-productos/historial.md#corte-del-23112026).
+
 ## Archivos de trabajo y entregables
 
 Los siguientes nombres son referencias del espacio de trabajo `Actualzar Stock`.
@@ -153,5 +167,6 @@ Los siguientes nombres son referencias del espacio de trabajo `Actualzar Stock`.
 | `Control_Alta_Rappi_Saldo_Fisico.xlsx` | Control del 21/11 de 416 SKU con saldo físico, máximo y tiendas que alcanzan el mínimo. |
 | `Productos_Personalizados_Rappi_23-11-2026.xlsx` | **Vigente.** Plantilla con 48 fichas. |
 | `Control_Alta_Rappi_23-11-2026.xlsx` | **Vigente.** Control del nuevo corte con 1.847 filas, incluida la ausencia del presentador Ugreen. |
+| `Productos_Personalizados_Rappi_23-11-2026.xlsx-SUMMARY-20261123132534.csv` | Resultado devuelto por Rappi para los 48 SKU de la plantilla. |
 
-Los dos entregables vigentes están en `outputs/rappi-stock-2026-11-23/`. Los de 42 fichas quedaron en `outputs/01a2000a-0250-73d0-8c9b-3470080ceb13/` y los de 67 en `outputs/01a1ffa3-4b7a-7e23-bbd2-e60966d51503/`. El archivo histórico `.stock-work/rappi/versiones-reemplazadas/` contiene las subcarpetas `antes-minimo-20-d923328718d5/` para el lote de 89 fichas y `antes-stock-por-tienda-f22af2d1e702/` para el de 30. La carga, la asociación por sucursal y la regularización de disponibilidad siguen pendientes de confirmar.
+Los dos Excel de preparación vigentes están en `outputs/rappi-stock-2026-11-23/`. Los de 42 fichas quedaron en `outputs/01a2000a-0250-73d0-8c9b-3470080ceb13/` y los de 67 en `outputs/01a1ffa3-4b7a-7e23-bbd2-e60966d51503/`. El archivo histórico `.stock-work/rappi/versiones-reemplazadas/` contiene las subcarpetas `antes-minimo-20-d923328718d5/` para el lote de 89 fichas y `antes-stock-por-tienda-f22af2d1e702/` para el de 30. La importación del archivo de asociación y la disponibilidad después de importar siguen pendientes de confirmar.

@@ -3,9 +3,10 @@
 | Tarea | Punto de entrada | Último resultado documentado |
 |---|---|---|
 | Actualizar stock | [Guía de actualización](actualizar-stock/README.md) | Excel de Lima y Provincia validados localmente. Cada región conserva 16 filas pendientes de cruce. |
-| Subir productos | [Guía de alta masiva](subir-productos/README.md) | Corte del 23/11/2026 con 48 fichas. Se conservaron 41 y se incorporaron 7. |
+| Subir productos | [Guía de alta masiva](subir-productos/README.md) | El 23/11 Rappi creó 22 fichas, identificó 24 ya registradas y dejó dos pendientes por imágenes. |
+| Asociar productos | [Guía de asociación por tienda](asociar-productos/README.md) | Copia corregida con 612 filas de disponibilidad validada, 591 precios verificados y 21 pendientes. |
 
-**Qué tarea abrir.** Para cambiar disponibilidad y unidades de productos que ya existen en una tienda, abrir Actualizar stock. Para crear una ficha nueva en el catálogo, abrir Subir productos. El alcance confirmado del alta es una ficha por SKU para asociar a las seis tiendas. La regularización de disponibilidad y unidades se hace después con una exportación actualizada de MiTienda.
+**Qué tarea abrir.** Para crear una ficha de catálogo, usar Subir productos. Para configurar precio, descuento, disponibilidad y unidades por sucursal con `ProductosAsociacion`, usar Asociar productos. Para ajustes de disponibilidad de productos existentes con `ProductosActualizacion`, usar Actualizar stock.
 
 **Términos de los archivos.** En `Productos personalizados`, `Cantidad` es el número de unidades incluidas en la presentación comercial. En la exportación `Productos` de MiTienda, `Unidades disponibles` es el cupo vendible de ese SKU en esa tienda. Los Excel de control conservan la evidencia de cálculo y revisión.
 

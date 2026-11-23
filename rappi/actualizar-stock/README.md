@@ -4,6 +4,8 @@
 - [Provincia](provincia.md) — Arequipa, Cerro Colorado y Cusco.
 - [Historial, archivos e incidencias](historial.md) — resultados de las ejecuciones de noviembre de 2026.
 
+Para una exportación `ProductosAsociacion` que requiere precio y descuento además de disponibilidad y unidades, seguir la [guía de asociación por tienda](../asociar-productos/README.md).
+
 ## Preparar el cruce
 
 1. Reunir una exportación vigente de MiTienda y el inventario de la región. Guardar una copia de trabajo de la exportación. Registrar la fecha del corte y confirmar que ambas fuentes corresponden a las sucursales que se van a actualizar.

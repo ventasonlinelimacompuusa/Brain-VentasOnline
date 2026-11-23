@@ -90,9 +90,9 @@ De las 67 fichas anteriores se retiraron 25. Veintiuna tenían un máximo de 1 o
 
 ## 6. Registrar la carga y regularizar después
 
-Cuando se ejecute la carga, usar el archivo de alta vigente y registrar por SKU el resultado, el ID de producto o el motivo del rechazo. Comprobar las asociaciones en las seis tiendas y conservar las aceptadas antes de reintentar las rechazadas. La carga y sus asociaciones siguen pendientes de confirmación.
+Cuando se ejecute la carga, guardar el `-SUMMARY...csv` y registrar por SKU el resultado, el ID de producto o el motivo del rechazo. La [guía de revisión del CSV](revisar-reporte-de-alta.md) detalla el cruce. El corte del 23/11 ya tiene [resultado de alta](historial.md#resultado-de-la-carga-en-rappi).
 
-Para ajustar la disponibilidad, partir de una exportación posterior de MiTienda y un inventario reciente. Aplicar la [guía de actualización de stock](../actualizar-stock/README.md) y las reglas de [Lima](../actualizar-stock/lima.md) y [Provincia](../actualizar-stock/provincia.md). Esas reglas incluyen, en su etapa correspondiente, el uso de `LIMA` para Mall del Sur y la condición de `TIENDA MA.` para usar `PRINCIPAL` en Arequipa. Registrar por tienda las unidades vendibles, los productos inhabilitados y cualquier saldo pendiente.
+Para configurar precio y stock después del alta, partir de la [exportación de asociación](../asociar-productos/README.md) de MiTienda y un inventario reciente. Para un ajuste posterior de disponibilidad, aplicar la [guía de actualización de stock](../actualizar-stock/README.md). Registrar por tienda las unidades vendibles, los productos inhabilitados y cualquier saldo pendiente.
 
 | Registro para el siguiente lote | Qué completar |
 |---|---|
