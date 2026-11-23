@@ -80,11 +80,48 @@ Se recalcularon los 416 registros con el [criterio de stock total y físico por 
 
 El control de esta etapa registró 337 excluidos por stock, 10 RAM con categoría pendiente y dos fichas con descripciones contradictorias. Quedaron seis fotos por completar. La plantilla de 30 fichas seguía abierta, por lo que la entrega de 67 se guardó con el nombre `Productos_Personalizados_Rappi_Stock_Por_Tienda.xlsx`.
 
-## Revisión vigente · saldo físico en tiendas Rappi
+## Revisión del 21/11/2026 · saldo físico en tiendas Rappi
 
 Se validó el saldo físico de las seis tiendas para los 416 SKU del control. De las 67 fichas anteriores, 41 tienen al menos tres unidades en una misma tienda y se conservó el Aula F75 Max (`TAUF75BDS`) como única excepción solicitada. Se retiraron 25 fichas. Los Dixon `CACA6CACOD` y `CABLUTPCT5` tienen saldo solo en Tacna. El hub `AHUBCM693` tiene 16 de total y un máximo físico de dos en una tienda. El Aula tiene 10 en el almacén LIMA y cero en las seis tiendas. Su saldo físico queda por confirmar antes de activar disponibilidad.
 
 El control nuevo indica las tiendas con saldo suficiente para cada SKU. Quedaron tres fotos pendientes en la plantilla y nueve RAM que cumplen el mínimo físico pendientes de categoría. Se conservaron los campos de catálogo de las 42 fichas de la versión anterior. Consultar [el criterio vigente y el detalle de la verificación](validar-stock-para-alta.md).
+
+## Corte del 23/11/2026
+
+Se usó `STOCK-23-11-2026.xls`, hoja `STOCK ALMACENES`, con 1.846 SKU. Se excluyeron 554 por `TOTAL` igual a uno. Para los demás siguió el mínimo físico de tres unidades en una misma tienda. En 1.317 filas, `TOTAL` superó la suma de las ocho columnas visibles. En el control, `Q:V` tiene los saldos de las tiendas, `Y:Z` los de `LIMA` y `PRINCIPAL`, `AA` la suma visible, `AB` la diferencia y `AC` la fila de origen.
+
+La plantilla quedó con 48 fichas. Se conservaron 41 de las 42 anteriores y se incorporaron siete. El presentador Ugreen `UGR50654` quedó en el control como ausente, con los saldos vacíos. El Aula `TAUF75BDS` continúa como excepción de alta. El nuevo corte informa 10 en `TOTAL`, 8 en el almacén `LIMA` y cero en las seis tiendas. Su disponibilidad requiere verificar el saldo por sucursal.
+
+| SKU incorporado | Producto | Tiendas con al menos tres unidades |
+|---|---|---|
+| `ASISALX5TO` | Alexa Echo Dot de 5.ª generación, gris | Mall del Sur 5, Cusco 5 |
+| `BRAS31RNG` | Barra de sonido Halion HA-S31R | Cusco 4 |
+| `CWCHWC1001` | Cámara web Cybertel Hamilton WC1001 | Plaza Norte 3, Mall del Sur 3 |
+| `CWMCRCW71` | Cámara web Micronic Magnus W701 | Plaza Norte 4, Mall del Sur 3 |
+| `HBATM2881` | Hub Astrom MH2381 | Plaza Norte 3, Mall del Sur 3 |
+| `LCTDNIPCG` | Lector de DNI USB-A PC/SC | Plaza Norte 3, Plaza Lima Sur 4, Mall del Sur 4 |
+| `PRMIRS314` | Parlante Micronics Iron Mic S314B | Plaza Norte 3 |
+
+| Estado del control | SKU |
+|---|---:|
+| En plantilla | 47 |
+| En plantilla por excepción | 1 |
+| Excluido por total de 1 | 554 |
+| Saldo menor a 3 en cada tienda | 790 |
+| Sin saldo en tiendas Rappi | 132 |
+| Excluido por surtido | 56 |
+| Ya figura en MiTienda | 235 |
+| Revisar alta previa | 4 |
+| Posible duplicado | 1 |
+| Revisión comercial | 15 |
+| Pendiente categoría | 9 |
+| Ficha contradictoria | 2 |
+| No figura en el nuevo stock | 1 |
+| **Total** | **1.847** |
+
+Nueve memorias RAM quedaron pendientes de categoría. Las dos fichas con descripción contradictoria se comprobaron de nuevo en el ERP. El parlante Xiaomi `PRLXA28RS` muestra el modelo S28H en el nombre y S28D en la descripción. El texto de la tinta Innova `TIBRH1BK` corresponde a un altavoz. Las fotos pendientes son `ADBSTPCV8`, `ADAPINT2UM`, `CBS061ERJO`, `CWCHWC1001`, `CWMCRCW71` y `LCTDNIPCG`. El precio final recalculado de las 41 fichas conservadas coincidió con el del lote anterior.
+
+Los archivos se guardaron en la carpeta local `outputs/rappi-stock-2026-11-23/` del espacio de trabajo `Actualzar Stock`.
 
 ## Archivos de trabajo y entregables
 
@@ -93,6 +130,7 @@ Los siguientes nombres son referencias del espacio de trabajo `Actualzar Stock`.
 | Archivo | Contenido |
 |---|---|
 | `STOCKGENERAL21-11-2026.xls` | Inventario consolidado de Lima y Provincia, precios y promociones de origen. |
+| `STOCK-23-11-2026.xls` | Inventario vigente de 1.846 SKU, con saldo físico por tienda, almacenes, `TOTAL`, precios y promociones. |
 | `ProductosPersonalizados-es.xlsx` | Plantilla de creación de fichas. |
 | `ProductosActualizacion-es (6).xlsx` y `ProductosActualizacion-PROVINCIA.xlsx` | Exportaciones de actualización utilizadas para el cruce inicial de catálogo. |
 | `productos.xlsx` | Exportación del ERP usada para revisar marcas y números de parte. |
@@ -111,7 +149,9 @@ Los siguientes nombres son referencias del espacio de trabajo `Actualzar Stock`.
 | `Control_Alta_Rappi_Minimo_20.xlsx` | Control histórico de la revisión de mínimo 20. |
 | `Productos_Personalizados_Rappi_Stock_Por_Tienda.xlsx` | Plantilla histórica de 67 fichas. |
 | `Control_Alta_Rappi_Stock_Por_Tienda.xlsx` | Control histórico que admitía por total consolidado o por saldo en una tienda. |
-| `Productos_Personalizados_Rappi_Saldo_Fisico.xlsx` | **Vigente.** Plantilla de alta con 42 fichas, incluida la excepción del Aula F75 Max. |
-| `Control_Alta_Rappi_Saldo_Fisico.xlsx` | **Vigente.** Control de 416 SKU con saldo físico, máximo y tiendas que alcanzan el mínimo. |
+| `Productos_Personalizados_Rappi_Saldo_Fisico.xlsx` | Plantilla de alta del 21/11 con 42 fichas, incluida la excepción del Aula F75 Max. |
+| `Control_Alta_Rappi_Saldo_Fisico.xlsx` | Control del 21/11 de 416 SKU con saldo físico, máximo y tiendas que alcanzan el mínimo. |
+| `Productos_Personalizados_Rappi_23-11-2026.xlsx` | **Vigente.** Plantilla con 48 fichas. |
+| `Control_Alta_Rappi_23-11-2026.xlsx` | **Vigente.** Control del nuevo corte con 1.847 filas, incluida la ausencia del presentador Ugreen. |
 
-Los dos entregables vigentes están en `outputs/01a2000a-0250-73d0-8c9b-3470080ceb13/`. Los de 67 fichas quedaron en `outputs/01a1ffa3-4b7a-7e23-bbd2-e60966d51503/`. El archivo histórico `.stock-work/rappi/versiones-reemplazadas/` contiene las subcarpetas `antes-minimo-20-d923328718d5/` para el lote de 89 fichas y `antes-stock-por-tienda-f22af2d1e702/` para el de 30. La carga, la asociación por sucursal y la regularización de disponibilidad siguen pendientes de confirmar.
+Los dos entregables vigentes están en `outputs/rappi-stock-2026-11-23/`. Los de 42 fichas quedaron en `outputs/01a2000a-0250-73d0-8c9b-3470080ceb13/` y los de 67 en `outputs/01a1ffa3-4b7a-7e23-bbd2-e60966d51503/`. El archivo histórico `.stock-work/rappi/versiones-reemplazadas/` contiene las subcarpetas `antes-minimo-20-d923328718d5/` para el lote de 89 fichas y `antes-stock-por-tienda-f22af2d1e702/` para el de 30. La carga, la asociación por sucursal y la regularización de disponibilidad siguen pendientes de confirmar.

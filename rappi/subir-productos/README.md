@@ -2,6 +2,8 @@
 
 El flujo confirmado prepara una ficha por SKU para asociarla a Plaza Norte, Plaza Lima Sur, Mall del Sur, Arequipa, Cerro Colorado y Cusco. La disponibilidad de cada sucursal se regulariza después con la [guía de actualización de stock](../actualizar-stock/README.md).
 
+La [guía para replicar el alta en Excel](replicar-alta.md) reúne los archivos, el cruce por SKU, las columnas por tienda, los ejemplos del último corte y los controles de entrega.
+
 | Paso | Instrucciones | Resultado esperado |
 |---|---|---|
 | 1. Elegir SKU | [Seleccionar y revisar duplicados](seleccionar-productos.md) y [validar stock para el alta](validar-stock-para-alta.md) | Lista de candidatos con saldo, criterio de ingreso y motivos de exclusión. |
@@ -20,6 +22,6 @@ El flujo confirmado prepara una ficha por SKU para asociarla a Plaza Norte, Plaz
 
 ## Punto de partida para retomar el trabajo
 
-Para retomar el alta, usar `Productos_Personalizados_Rappi_Saldo_Fisico.xlsx` y `Control_Alta_Rappi_Saldo_Fisico.xlsx`. La plantilla vigente contiene 42 fichas, con tres fotos pendientes. De ellas, 41 tienen por lo menos tres unidades físicas en una misma tienda Rappi. El Aula F75 Max es la única excepción de alta y requiere confirmar su saldo por sucursal para activar disponibilidad. El control reúne 416 SKU y registra nueve memorias RAM con stock suficiente y categoría pendiente. Quedan por confirmar el catálogo vigente, la carga y la asociación en el portal.
+Para retomar el alta, usar `Productos_Personalizados_Rappi_23-11-2026.xlsx` y `Control_Alta_Rappi_23-11-2026.xlsx`. La plantilla contiene 48 fichas. Se excluyen los SKU con `TOTAL` de una unidad y se mantiene el mínimo físico de tres unidades en una misma tienda, con el Aula F75 Max como excepción de alta. El control incluye los 1.846 SKU del nuevo corte y un SKU de la plantilla previa ausente del inventario. El [registro del 23/11/2026](historial.md#corte-del-23112026) detalla los cambios y la ubicación local de los Excel. Quedan por confirmar el catálogo vigente, la carga y la asociación en el portal.
 
 El [historial](historial.md) conserva las etapas anteriores. Para actualizar la selección con un nuevo corte, consultar el [criterio de stock total y físico por tienda](validar-stock-para-alta.md) y verificar los datos que cambiaron.

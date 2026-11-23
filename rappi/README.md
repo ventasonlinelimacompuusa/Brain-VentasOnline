@@ -3,7 +3,7 @@
 | Tarea | Punto de entrada | Último resultado documentado |
 |---|---|---|
 | Actualizar stock | [Guía de actualización](actualizar-stock/README.md) | Excel de Lima y Provincia validados localmente. Cada región conserva 16 filas pendientes de cruce. |
-| Subir productos | [Guía de alta masiva](subir-productos/README.md) | Plantilla vigente de 42 fichas. 41 cumplen el mínimo físico en tienda y el Aula F75 Max es la única excepción solicitada. |
+| Subir productos | [Guía de alta masiva](subir-productos/README.md) | Corte del 23/11/2026 con 48 fichas. Se conservaron 41 y se incorporaron 7. |
 
 **Qué tarea abrir.** Para cambiar disponibilidad y unidades de productos que ya existen en una tienda, abrir Actualizar stock. Para crear una ficha nueva en el catálogo, abrir Subir productos. El alcance confirmado del alta es una ficha por SKU para asociar a las seis tiendas. La regularización de disponibilidad y unidades se hace después con una exportación actualizada de MiTienda.
 

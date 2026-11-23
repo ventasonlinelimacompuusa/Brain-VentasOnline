@@ -4,7 +4,11 @@
 
 Admitir un SKU cuando al menos una de las seis tiendas de Rappi tenga **3 unidades físicas o más**. Evaluar cada sucursal por separado. El saldo consolidado se conserva como referencia. Los saldos de almacenes, puntos ajenos a Rappi y las unidades repartidas entre sucursales quedan fuera del cálculo de admisión. Usar las columnas físicas `PLAZA NORTE`, `P. LIMA SUR`, `MALL DEL SUR`, `TIENDA MA.`, `T. CERRO` y `RP. CUSCO` del inventario. `TAUF75BDS`, Aula F75 Max, es la única excepción solicitada. Verificar el saldo de cada sucursal al [regularizar disponibilidad](../actualizar-stock/README.md).
 
-### Resultado del nuevo cruce
+Para repetir el cruce en otro corte, consultar el [mapeo de columnas y la comprobación en Excel](replicar-alta.md#3-validar-el-saldo-físico-por-tienda).
+
+Desde el corte del 23/11/2026, comprobar primero que `TOTAL` sea de al menos dos unidades. Luego usar los saldos directos de cada tienda para comprobar el mínimo físico. En el control, `Y:Z` separa los almacenes `LIMA` y `PRINCIPAL`, y `AB` registra la diferencia entre `TOTAL` y la suma visible. La excepción del Aula aplica al mínimo físico. [Archivos y resultados del 23/11/2026](historial.md#corte-del-23112026)
+
+### Resultado del cruce del 21/11/2026
 
 Con el corte `STOCKGENERAL21-11-2026.xls`, se validaron 416 SKU del control y se volvió a filtrar la plantilla de 67 fichas. Quedaron 42, con 41 que cumplen el mínimo físico y una excepción. Se retiraron 25, de las cuales cuatro tenían cero en las seis tiendas y 21 tenían un máximo de una o dos unidades en cualquier sucursal. Nueve RAM tienen saldo físico suficiente y siguen pendientes de categoría. Tres fichas de la plantilla requieren foto.
 
@@ -26,7 +30,7 @@ Con el corte `STOCKGENERAL21-11-2026.xls`, se validaron 416 SKU del control y se
 
 Un mismo SKU puede calificar en varias tiendas. El control registra el saldo por sucursal en `Q:V`, el máximo en `W` y las tiendas que alcanzan el mínimo en `X`. El valor de la columna `TOTAL` del inventario se muestra en `L` como referencia. Antes de entregar, se comprobaron los saldos de los 416 SKU contra el inventario y los campos de las 42 fichas contra la versión anterior.
 
-Los archivos vigentes son `Productos_Personalizados_Rappi_Saldo_Fisico.xlsx` y `Control_Alta_Rappi_Saldo_Fisico.xlsx`, en `outputs/01a2000a-0250-73d0-8c9b-3470080ceb13/`. Las fotos pendientes corresponden a `ADBSTPCV8`, `ADAPINT2UM` y `CBS061ERJO`.
+Los archivos de ese corte son `Productos_Personalizados_Rappi_Saldo_Fisico.xlsx` y `Control_Alta_Rappi_Saldo_Fisico.xlsx`, en `outputs/01a2000a-0250-73d0-8c9b-3470080ceb13/`. Las fotos pendientes correspondían a `ADBSTPCV8`, `ADAPINT2UM` y `CBS061ERJO`.
 
 ## Revisión anterior · 13 unidades totales o 3 en tienda
 
