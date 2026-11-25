@@ -4,6 +4,7 @@ Documentación operativa de Ventas Online de Compuusa. Cada canal tiene su propi
 
 ## Canales
 
-- [Rappi](rappi/README.md) — actualización de stock y alta masiva de productos en MiTienda.
+- [Rappi](rappi/README.md) — alta, asociación y actualización de stock en MiTienda.
+- [Mercado Libre](mercado-libre/README.md) — actualización de publicaciones, alta masiva, galerías y validación de precios.
 
 Al registrar una ejecución, anotar la fecha del inventario, los nombres de los archivos utilizados y entregados, las verificaciones, las incidencias y el estado de cualquier carga en plataforma. Los archivos operativos se consultan en el espacio de trabajo autorizado de cada ejecución.
