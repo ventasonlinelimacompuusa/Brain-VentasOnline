@@ -2,7 +2,7 @@
 
 | Tarea | Punto de entrada | Último resultado documentado |
 |---|---|---|
-| Actualizar stock | [Guía de actualización](actualizar-stock/README.md) | Excel de Lima y Provincia validados localmente. Cada región conserva 16 filas pendientes de cruce. |
+| Actualizar stock | [Guía de actualización](actualizar-stock/README.md) | Corte del 30/11 con 2.811 filas de disponibilidad y unidades verificadas, 2.751 precios validados y 60 precios pendientes con productos desactivados. [Registro del corte](actualizar-stock/corte-30-11-2026.md). |
 | Subir productos | [Guía de alta masiva](subir-productos/README.md) | El 23/11 Rappi creó 22 fichas, identificó 24 ya registradas y dejó dos pendientes por imágenes. |
 | Asociar productos | [Guía de asociación por tienda](asociar-productos/README.md) | Copia corregida con 612 filas de disponibilidad validada, 591 precios verificados y 21 pendientes. |
 

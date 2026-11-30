@@ -1,6 +1,12 @@
 # Historial de actualización de stock
 
-Los dos Excel se generaron y verificaron localmente. La importación en MiTienda queda sin confirmar. Las rutas de esta página parten de la carpeta de trabajo `Actualzar Stock`.
+Los Excel se generaron y verificaron localmente. La importación en MiTienda queda sin confirmar. Las rutas de esta página parten de la carpeta de trabajo `Actualzar Stock`.
+
+## Corte del 30 de noviembre de 2026
+
+El [registro completo](corte-30-11-2026.md) documenta la auditoría del archivo recibido, el recálculo con `STOCKTOTAL30.11.2026.xls`, las equivalencias y el cierre de pendientes. Se verificaron las 2.811 filas de disponibilidad y unidades y 2.751 precios. Los 60 precios pendientes conservaron su valor anterior y sus productos quedaron `NO`, 0 por indicación del usuario. El descuento quedó en 0 en todas las filas.
+
+La versión final es `outputs/rappi-final-2026-11-30/Rappi_final_30-11-2026.xlsx`, acompañada por `Control_Rappi_30-11-2026.xlsx` en la misma carpeta. El control incluye las pestañas `Control`, `Pendientes` y `84 precios revisados`.
 
 ## Lima · 17 de noviembre de 2026
 

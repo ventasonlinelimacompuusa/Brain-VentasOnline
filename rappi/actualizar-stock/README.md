@@ -6,13 +6,17 @@
 
 Para una exportación `ProductosAsociacion` que requiere precio y descuento además de disponibilidad y unidades, seguir la [guía de asociación por tienda](../asociar-productos/README.md).
 
+Cuando el usuario solicita recalcular también precio y descuento en una plantilla de actualización, aplicar esas mismas reglas a `K:L` y las reglas por sede a `M:N`. El [corte del 30/11/2026](corte-30-11-2026.md) documenta esa ejecución y sus equivalencias vigentes.
+
 ## Preparar el cruce
 
 1. Reunir una exportación vigente de MiTienda y el inventario de la región. Guardar una copia de trabajo de la exportación. Registrar la fecha del corte y confirmar que ambas fuentes corresponden a las sucursales que se van a actualizar.
 2. Revisar la segunda hoja `Productos`. En los formatos validados, los datos empiezan en la fila 6. `C` es el ID de tienda, `D` el nombre de tienda, `E` el ID de producto, `G` el SKU, `H` el nombre de producto, `M` la disponibilidad y `N` las unidades disponibles. Considerar también las filas ocultas o filtradas.
 3. Indexar el inventario por `CODIGO` y detectar duplicados antes de cruzar. Un duplicado ambiguo impide decidir qué saldo corresponde. En las ejecuciones originales el cálculo se detenía si el inventario contenía códigos duplicados.
-4. Para comparar, quitar el prefijo inicial `compuusape_`, incluidas sus repeticiones consecutivas. La detección del prefijo admite variaciones de mayúsculas. Comparar el código restante de forma exacta y como texto, respetando las letras, separadores y ceros iniciales. Conservar el SKU original de MiTienda en el Excel.
-5. Si el código resultante contiene exclusivamente dígitos, asignar `NO` y `0`. Para los demás códigos, exigir una coincidencia exacta y una tienda identificada. Registrar como pendiente un SKU vacío o ilegible, un código ausente, una tienda no confirmada o un saldo inválido.
+4. Para comparar, quitar el prefijo inicial `compuusape_`, incluidas sus repeticiones consecutivas. La detección del prefijo admite variaciones de mayúsculas. Comparar el código restante de forma exacta y como texto, respetando las letras, separadores y ceros iniciales. Conservar el SKU original de MiTienda en el Excel. Buscar primero el código exacto vigente antes de recurrir a una equivalencia histórica. Comprobar los espacios iniciales o finales y registrar cualquier ajuste utilizado para el cruce. Una normalización que produzca códigos duplicados requiere revisión. El 30/11, `ADRMLG35H` coincidió con un código de origen que tenía un espacio final.
+5. Si el código resultante contiene exclusivamente dígitos y carece de equivalencia confirmada, asignar `NO` y `0`. Con equivalencia confirmada, usar el código de destino para precio y stock. Por ejemplo, `798302161443` corresponde a `CADEPOXT12` y `97855088802` a `KTLOGMK120`. Para los demás códigos, exigir una coincidencia exacta y una tienda identificada. Registrar como pendiente un SKU vacío o ilegible, un código ausente, una tienda no confirmada o un saldo inválido.
+
+Una desactivación por ausencia de inventario corresponde al corte revisado. Volver a calcular cuando el producto aparezca en un inventario posterior con saldo válido. El usuario autorizó desactivar los productos que conservaron precio pendiente al cierre del 30/11, conservando el precio anterior. Registrar esa decisión en el control.
 
 ## Calcular disponibilidad y unidades
 
