@@ -6,5 +6,6 @@ Documentación operativa de Ventas Online de Compuusa. Cada canal tiene su propi
 
 - [Rappi](rappi/README.md) — alta, asociación y actualización de stock en MiTienda.
 - [Mercado Libre](mercado-libre/README.md) — actualización de publicaciones, alta masiva, galerías y validación de precios.
+- [Web Compuusa Importación](web-compuusa-importacion/README.md) — nomenclatura, descripción comercial y categorización de productos de importación.
 
 Al registrar una ejecución, anotar la fecha del inventario, los nombres de los archivos utilizados y entregados, las verificaciones, las incidencias y el estado de cualquier carga en plataforma. Los archivos operativos se consultan en el espacio de trabajo autorizado de cada ejecución.
