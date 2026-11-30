@@ -23,7 +23,9 @@ Si el usuario entrega un título definitivo y pide una descripción, copia el t�
 
 ## Descripción comercial
 
-Usa dos párrafos breves en español, listos para copiar. El primero presenta el producto y su utilidad. El segundo explica por qué elegirlo, con beneficios de rendimiento o uso cotidiano que se desprendan de características verificadas. Coloca las especificaciones detalladas en la ficha técnica cuando se soliciten.Usa el nombre definitivo como título H2 y los dos subtítulos como H3, todos en negrita. Deja una línea en blanco entre cada encabezado y párrafo y entre los bloques. Escribe cada párrafo en una sola línea, sin saltos internos ni interlineado especial. Cuando el usuario envíe un nombre y características, entrega siempre la descripción comercial junto con los campos solicitados.
+Usa dos párrafos breves en español, listos para copiar. El primero presenta el producto y su utilidad. El segundo explica por qué elegirlo, con beneficios de rendimiento o uso cotidiano que se desprendan de características verificadas. Coloca las especificaciones detalladas en la ficha técnica cuando se soliciten.
+
+Usa el nombre definitivo como título H2 y los dos subtítulos como H3, todos en negrita. Deja una línea en blanco entre cada encabezado y párrafo y entre los bloques. Escribe cada párrafo en una sola línea, sin saltos internos ni interlineado especial. Cuando el usuario envíe un nombre y características, entrega siempre la descripción comercial junto con los campos solicitados.
 
 ```markdown
 ## **[NOMBRE DEFINITIVO]**
