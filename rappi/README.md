@@ -11,3 +11,5 @@
 **Términos de los archivos.** En `Productos personalizados`, `Cantidad` es el número de unidades incluidas en la presentación comercial. En la exportación `Productos` de MiTienda, `Unidades disponibles` es el cupo vendible de ese SKU en esa tienda. Los Excel de control conservan la evidencia de cálculo y revisión.
 
 **Último corte documentado.** Noviembre de 2026. Los archivos que figuran en los historiales corresponden a ese corte. Para una nueva ejecución, usar inventario y exportaciones vigentes y volver a comprobar las cabeceras y las sucursales.
+
+**Regla vigente desde el 10/12/2026.** Mall Arequipa utiliza `TIENDA MA.` y Raymondi utiliza `PRINCIPAL`. Cada tienda aplica los umbrales de forma independiente. La [guía de Provincia](actualizar-stock/provincia.md) contiene las equivalencias y ejemplos para actualización y asociación.

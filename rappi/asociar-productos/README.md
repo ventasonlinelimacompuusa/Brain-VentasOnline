@@ -5,7 +5,7 @@ Usar `ProductosAsociacion` cuando corresponda configurar precio, descuento, disp
 ## Preparar el cruce
 
 1. Guardar una copia de la exportación de asociación y abrir el inventario más reciente. Registrar los nombres de ambos archivos, la fecha de corte y las tiendas incluidas. En el corte del 23/11 se usaron `ProductosAsociacion-es23-11-2026.xlsx` y `STOCK-23-11-2026.xls`, hoja `STOCK ALMACENES`.
-2. En la segunda hoja `Productos`, los datos del formato probado comienzan en la fila 6. Verificar `C` ID de tienda, `D` nombre de tienda, `E` ID del producto, `G` SKU y `H` nombre. Mantener una fila por asociación del archivo de origen y trabajar también las filas ocultas o filtradas. Excluir las filas de `COMPUUSA RAYMONDI` en este corte por instrucción expresa.
+2. En la segunda hoja `Productos`, los datos del formato probado comienzan en la fila 6. Verificar `C` ID de tienda, `D` nombre de tienda, `E` ID del producto, `G` SKU y `H` nombre. Mantener una fila por asociación del archivo de origen y trabajar también las filas ocultas o filtradas. Desde el 10/12/2026, incluir `COMPUUSA RAYMONDI` cuando figure en la exportación y calcular su stock con `PRINCIPAL`. La exclusión de Raymondi correspondió al corte del 23/11/2026.
 3. Leer el SKU como texto y quitar las repeticiones iniciales de `compuusape_` solo para comparar. Buscar primero el código exacto en `CODIGO`, conservando letras, separadores y ceros iniciales. Revisar espacios en los extremos y registrar cualquier ajuste. Si hace falta una [equivalencia confirmada](historial.md#equivalencias-y-desactivaciones), usar el código de destino para buscar tanto precio como stock y registrar el cruce. Comprobar que una equivalencia histórica siga correspondiendo al modelo del inventario vigente. El [corte del 30/11](../actualizar-stock/corte-30-11-2026.md) corrigió `SMPLS108G` a su coincidencia exacta e incorporó CAB244W, ADRMLG35H y MK120. Mantener el SKU original en `G`. Verificar coincidencias ambiguas o duplicadas antes de calcular.
 
 ## Completar precio y descuento
@@ -26,11 +26,12 @@ Aplicar la [tabla de recargos](../subir-productos/calcular-precios.md) sobre la 
 | `COMPUUSA PLAZA NORTE` | `PLAZA NORTE` |
 | `Compuusa Plaza Lima Sur` | `P. LIMA SUR` |
 | `Compuusa San Juan de Miraflores` | `MALL DEL SUR` + `LIMA`. Sumar aunque una de las dos cantidades sea cero. |
-| `Compuusa Arequipa` | `PRINCIPAL` + `TIENDA MA.` si `TIENDA MA.` tiene al menos 1 unidad. Si `TIENDA MA.` vale cero, asignar `NO` y 0. |
+| `Compuusa Arequipa`, Mall Arequipa | `TIENDA MA.` de forma independiente, desde el 10/12/2026. |
+| `COMPUUSA RAYMONDI` | `PRINCIPAL` de forma independiente, desde el 10/12/2026. |
 | `COMPUUSA CERRO COLORADO` | `T. CERRO` |
 | `Compuusa Cusco` | `RP. CUSCO` |
 
-Verificar que cada saldo requerido sea un entero mayor o igual a cero. Aplicar `NO` y 0 para 0 a 2 unidades, `SI` y 1 para 3 a 4, y `SI` y 2 desde 5. La condición de Arequipa se comprueba antes de aplicar los umbrales. Estas son las reglas de disponibilidad por asociación. El [filtro físico para elegir fichas de alta](../subir-productos/validar-stock-para-alta.md) se aplica en la etapa de catálogo.
+Verificar que cada saldo requerido sea un entero mayor o igual a cero. Aplicar `NO` y 0 para 0 a 2 unidades, `SI` y 1 para 3 a 4, y `SI` y 2 desde 5. Mall Arequipa y Raymondi aplican esos umbrales a su propia columna. Consultar los [ejemplos vigentes de Provincia](../actualizar-stock/provincia.md). Estas son las reglas de disponibilidad por asociación. El [filtro físico para elegir fichas de alta](../subir-productos/validar-stock-para-alta.md) se aplica en la etapa de catálogo.
 
 Para un SKU numérico sin equivalencia confirmada, aplicar `NO` y 0. Si tiene equivalencia confirmada, usar el saldo del código de destino. Para los SKU expresamente desactivados, aplicar `NO` y 0 y dejar pendiente el precio cuando falta en el inventario. Una ausencia sin instrucción de desactivación o un saldo inválido requiere revisión. Registrar los valores originales y resolver cualquier `SI` sin unidades antes de enviar el archivo.
 

@@ -1,7 +1,7 @@
 # Actualizar stock de productos existentes
 
 - [Lima](lima.md) — Plaza Norte, Plaza Lima Sur y Mall del Sur.
-- [Provincia](provincia.md) — Arequipa, Cerro Colorado y Cusco.
+- [Provincia](provincia.md) — Mall Arequipa, Raymondi, Cerro Colorado y Cusco. Regla independiente vigente desde el 10/12/2026.
 - [Historial, archivos e incidencias](historial.md) — resultados de las ejecuciones de noviembre de 2026.
 
 Para una exportación `ProductosAsociacion` que requiere precio y descuento además de disponibilidad y unidades, seguir la [guía de asociación por tienda](../asociar-productos/README.md).
@@ -28,7 +28,7 @@ Usar la fórmula de la tienda descrita en [Lima](lima.md) o [Provincia](provinci
 | 3 a 4 | `SI` | 1 |
 | 5 o más | `SI` | 2 |
 
-En Arequipa se exige además que `TIENDA MA.` tenga al menos 1 unidad. Cuando tiene cero y los saldos son válidos, queda `NO` y `0` aunque el almacén `PRINCIPAL` tenga existencias.
+Desde el 10/12/2026, Mall Arequipa utiliza únicamente `TIENDA MA.` y Raymondi utiliza únicamente `PRINCIPAL`. Aplicar los umbrales a cada saldo por separado. La suma condicionada de ambas columnas corresponde a los cortes históricos de noviembre.
 
 ## Guardar y validar
 

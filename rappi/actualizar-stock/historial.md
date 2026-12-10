@@ -2,7 +2,13 @@
 
 Los Excel se generaron y verificaron localmente. La importación en MiTienda queda sin confirmar. Las rutas de esta página parten de la carpeta de trabajo `Actualzar Stock`.
 
+## Cambio de regla del 10 de diciembre de 2026
+
+Por instrucción del usuario, Mall Arequipa utiliza `TIENDA MA.` y Raymondi utiliza `PRINCIPAL`, con los umbrales aplicados de forma independiente a cada sede. La guía vigente está en [Provincia](provincia.md). El cambio se documentó para las siguientes ejecuciones.
+
 ## Corte del 30 de noviembre de 2026
+
+La suma condicionada aplicada a Arequipa en este corte corresponde a la regla histórica de noviembre.
 
 El [registro completo](corte-30-11-2026.md) documenta la auditoría del archivo recibido, el recálculo con `STOCKTOTAL30.11.2026.xls`, las equivalencias y el cierre de pendientes. Se verificaron las 2.811 filas de disponibilidad y unidades y 2.751 precios. Los 60 precios pendientes conservaron su valor anterior y sus productos quedaron `NO`, 0 por indicación del usuario. El descuento quedó en 0 en todas las filas.
 

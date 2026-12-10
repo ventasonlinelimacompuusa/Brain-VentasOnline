@@ -1,23 +1,38 @@
 # Actualizar stock · Provincia
 
-Aplicar el [procedimiento común](README.md) con la exportación de Provincia y el inventario de Provincia. Los nombres del corte documentado fueron `ProductosActualizacion-PROVINCIA.xlsx`, hoja `Productos`, y `STOCK2026-PROVINCIA.xls`, hoja `STOCK ALMACENES`.
+Regla vigente desde el **10/12/2026**, confirmada por el usuario. Aplicar el [procedimiento común](README.md) al inventario y la exportación vigentes.
 
-| Tienda | Nombre de MiTienda | ID | Saldo de `STOCK ALMACENES` |
+| Tienda | Nombre documentado en MiTienda | ID conocido | Columna de stock |
 |---|---|---:|---|
-| Arequipa | `Compuusa Arequipa` | 15082 | `PRINCIPAL` (`F`) + `TIENDA MA.` (`G`), condicionado a `TIENDA MA.` |
-| Cerro Colorado | `COMPUUSA CERRO COLORADO` | 60055 | `T. CERRO` (`H`) |
-| Cusco | `Compuusa Cusco` | 66254 | `RP. CUSCO` (`I`) |
+| Mall Arequipa | `Compuusa Arequipa` | 15082 | `TIENDA MA.` |
+| Raymondi | `COMPUUSA RAYMONDI` | Comprobar en la exportación vigente | `PRINCIPAL` |
+| Cerro Colorado | `COMPUUSA CERRO COLORADO` | 60055 | `T. CERRO` |
+| Cusco | `Compuusa Cusco` | 66254 | `RP. CUSCO` |
 
-El inventario usa `CODIGO` en `B`. Cerro Colorado y Cusco usan su saldo individual. En Arequipa, validar ambos saldos y comprobar primero `TIENDA MA.`. Si es cero, registrar `NO` y `0`. Si tiene al menos una unidad, sumar con `PRINCIPAL` y aplicar los umbrales al total. `PRINCIPAL` es el almacén y su saldo puede variar, por eso se exige presencia en tienda.
+Mall Arequipa y Raymondi utilizan su columna de forma independiente. Buscar los saldos por encabezado, porque las posiciones cambian entre archivos. Verificar el nombre y el ID de cada tienda en la exportación vigente antes de escribir resultados. Raymondi utiliza `PRINCIPAL` conforme a la nueva instrucción del usuario.
 
-| Principal | Tienda MA. | Total | Resultado en MiTienda |
-|---:|---:|---:|---|
-| 3 | 0 | 3 | `NO`, 0 |
-| 10 | 0 | 10 | `NO`, 0 |
-| 0 | 1 | 1 | `NO`, 0 |
-| 2 | 1 | 3 | `SI`, 1 |
-| 0 | 3 | 3 | `SI`, 1 |
-| 3 | 1 | 4 | `SI`, 1 |
-| 4 | 1 | 5 | `SI`, 2 |
+Cada saldo debe ser un entero mayor o igual que cero. Aplicar los umbrales a la columna correspondiente a cada tienda.
 
-Durante la validación, comprobar todos los SKU de Arequipa con `TIENDA MA.` igual a cero. Los resultados del corte están en el [historial](historial.md#provincia--18-de-noviembre-de-2026).
+| Stock de la sede | Disponibilidad | Unidades disponibles |
+|---:|---|---:|
+| 0 a 2 | `NO` | 0 |
+| 3 a 4 | `SI` | 1 |
+| 5 o más | `SI` | 2 |
+
+## Ejemplos vigentes
+
+| PRINCIPAL | TIENDA MA. | Mall Arequipa | Raymondi |
+|---:|---:|---|---|
+| 10 | 0 | `NO`, 0 | `SI`, 2 |
+| 2 | 1 | `NO`, 0 | `NO`, 0 |
+| 4 | 3 | `SI`, 1 | `SI`, 1 |
+| 0 | 5 | `SI`, 2 | `NO`, 0 |
+| 5 | 2 | `NO`, 0 | `SI`, 2 |
+
+Comprobar por SKU y tienda el saldo de origen, el resultado esperado y las celdas guardadas. Un saldo ausente o inválido requiere revisión, con su motivo en el control.
+
+## Referencia histórica
+
+Hasta el corte del 30/11/2026 se aplicaba a Arequipa la suma de `PRINCIPAL` y `TIENDA MA.`, condicionada a presencia en `TIENDA MA.`. Esa regla corresponde a los resultados históricos de noviembre. Las siguientes actualizaciones y asociaciones aplicarán la regla independiente del 10/12/2026. La exclusión de Raymondi en la asociación del 23/11 también corresponde a aquel corte.
+
+Consultar el [historial de ejecuciones](historial.md) para las versiones anteriores. Este cambio documenta las reglas para próximas ejecuciones. La actualización de archivos y la importación de un nuevo corte se registrarán cuando se realicen.
