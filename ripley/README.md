@@ -18,3 +18,7 @@
 - Usar el precio final calculado con el parámetro vigente de Rappi. El recargo observado en el piloto fue S/ 10. Registrar promoción si existe un precio regular verificable. En los dos cables aprobados se aplicó precio único y disponibilidad del 05/12/2026 al 05/12/2030.
 - Guardar el ID de importación y verificar ficha publicada, precio y stock por SKU. El historial puede mostrar En curso cuando Catalog Manager ya muestra la ficha como publicada.
 - Conciliar antes y después, mantener el checklist al día y verificar el corte antes de reutilizar un archivo histórico.
+
+## Manual detallado
+
+Consulta el [manual operativo de Ripley](Manual_operativo_Ripley_11-12-2026.md) para rutas, procedimientos, ejemplos, incidencias y pendientes al 11/12/2026.
